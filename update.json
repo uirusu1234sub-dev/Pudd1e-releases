@@ -1,7 +1,7 @@
 {
-  "version": "2.7.0",
-  "build": 7,
-  "notes": "アプリ単体でSpringBoardを再起動できるリスプリング機能を追加しました。設定の適用やバックアップの復元のあとに案内が表示され、ホームとツールからも実行できます。",
-  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/poth0le-releases/main/poth0le-2.7.0.ipa",
-  "releasedAt": "2026-12-29"
+  "version": "2.8.0",
+  "build": 8,
+  "notes": "アプリアイコンを通常とダークの2種類にしました。IPAの取り込みと確認、App IDと署名の管理、ソースの閲覧、デーモン無効化の準備、PosterBoardパックの保管、リフレッシュレートの確認、機種偽装プリセットを追加しました。表示言語はシステム、日本語、English、简体中文、Españolから選べます。",
+  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/poth0le-releases/main/poth0le-2.8.0.ipa",
+  "releasedAt": "2026-12-30"
 }
