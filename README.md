@@ -8,8 +8,8 @@ poth0le は、iPhone / iPad 向けの MobileGestalt カスタマイズアプリ�
 
 | 項目 | 内容 |
 | --- | --- |
-| 最新バージョン | 2.6.0（ビルド 6） |
-| IPA | [poth0le-2.6.0.ipa](https://raw.githubusercontent.com/uirusu1234sub-dev/poth0le-releases/main/poth0le-2.6.0.ipa) |
+| 最新バージョン | 2.7.0（ビルド 7） |
+| IPA | [poth0le-2.7.0.ipa](https://raw.githubusercontent.com/uirusu1234sub-dev/poth0le-releases/main/poth0le-2.7.0.ipa) |
 | アップデート情報 | [update.json](https://raw.githubusercontent.com/uirusu1234sub-dev/poth0le-releases/main/update.json) |
 | 対応 OS | iOS / iPadOS 26.0 以降 |
 | 価格 | 無料（オープンソース、GNU GPL v3） |
@@ -27,6 +27,7 @@ poth0le は、iPhone / iPad 向けの MobileGestalt カスタマイズアプリ�
 | キー編集 | MobileGestalt の CacheExtra 全キーの検索（日本語名対応）・編集・追加・削除、お気に入り登録 |
 | プロファイル | 変更の組み合わせを保存・共有（識別子キーは自動で除外）、JSON の読み込み |
 | 安全策 | 適用前の自動バックアップ、手動バックアップの作成と書き出し、書き込み後の検証、バックアップ一覧、復元、変更履歴、変更の差分確認 |
+| リスプリング | アプリ単体で SpringBoard を再起動できます。設定の適用やバックアップの復元のあとに案内が表示され、ホームとツールからも実行できます |
 | AI案内 | やりたいことを自然な言葉で入力すると、該当するプリセット・キー・画面へ案内します。Apple Foundation Models（オンデバイス）に対応し、任意で OpenAI 互換のリモートAIも接続できます |
 | ツール | ファイルブラウザ（読み取り専用）、アプリ一覧とキャッシュ整理、デバイス情報、バッテリーと温度のライブ表示、画面更新の実測（FPS計測）、状態チェック、外観のアクセントカラー、壁紙・アイコン画像メーカー、デーモン図鑑、診断とログ |
 | アップデート | 新しいバージョンの公開を検知して通知します。「情報 ＞ ソフトウェアアップデート」からダウンロードできます |
@@ -45,7 +46,7 @@ poth0le は、iPhone / iPad 向けの MobileGestalt カスタマイズアプリ�
 1. ホームタブから使いたいプリセットを選ぶか、「キー編集」で個別のキーを変更してください。AI案内にやりたいことを入力して、該当する設定へ案内してもらうこともできます。
 2. 変更はまず予約されます。適用バーの差分で内容を確認してから、まとめて適用してください。
 3. 適用前には自動でバックアップが作成され、適用後には書き込み内容の検証が行われます。
-4. 適用後は端末を再起動してください。設定は再起動後に反映されます。
+4. 適用後は、表示される案内からリスプリングしてください。ホームとツールからも実行できます。リスプリングで反映されない設定は、端末を再起動してください。
 5. 元に戻したいときは、プリセットをオフにして適用するか、「ツール ＞ バックアップ」から復元してください。
 6. よく使う変更の組み合わせは、プロファイルとして保存できます。
 
@@ -67,6 +68,7 @@ poth0le は、iPhone / iPad 向けの MobileGestalt カスタマイズアプリ�
 - バックアップファイル（MobileGestalt の plist）には端末の識別子が含まれます。外部に共有せず、ご自身の保管用として「ファイル」などに保存してください。
 - LTPO に対応していない液晶パネルの端末では、パネル自体のリフレッシュレートは下げられません。「AOD低更新モード」で減らせるのはロック画面の描画更新だけです。バックライトは点いたままのため、画面を消している状態より電池を消費する場合があります。
 - PosterBoard への壁紙の直接インストールは iOS 27.3 では未対応です。壁紙ファイルの中身確認と画像作りはできます。
+- リスプリングを実行すると、一時的にロック画面へ戻る場合があります。OS のバージョンや設定の内容によっては、リスプリングだけでは反映されず、端末の再起動が必要な場合があります。
 - 電池の最大容量・サイクル数は、非脱獄では取得できません。
 - ファイルブラウザとキャッシュ整理の到達範囲は、署名と OS のバージョンにより変わります。
 
@@ -74,7 +76,9 @@ poth0le は、iPhone / iPad 向けの MobileGestalt カスタマイズアプリ�
 
 以下のオープンソースプロジェクトを利用し、または参考にしています。
 
-- [GestaltX](https://github.com/huami1314/GestaltX)（huamidev、GPL-3.0）: MobileGestalt へのアクセス層
+- [GestaltX](https://github.com/huami1314/GestaltX)（huamidev、GPL-3.0）: MobileGestalt へのアクセス層、リスプリング実装の適応元
+- NeoSpring（neonmodder123 の手法、skadz108 の Swift 実装、[rooootdev/neospring](https://github.com/rooootdev/neospring)）: リスプリング
+- [Nouvborne/Ketamine](https://github.com/Nouvborne/Ketamine)（GPL-3.0）: リスプリング実装の適応元
 - [hotd0g](https://github.com/lostfnm/hotd0g)（lostfnm）: iOS 27.3 以降のアクセス経路
 - worse_query（forcequitOS / Taj C）: iOS 27.2 以前のアクセス経路
 - MGKeys / Nugget: キー対応表の参照

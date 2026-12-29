@@ -1,7 +1,7 @@
 {
-  "version": "2.6.0",
-  "build": 6,
-  "notes": "設定項目のアイコンをSF Symbolsそのものに置き換えました。下タブは純正のLiquid Glassタブバーです。文言をAppleのような丁寧な表現に統一し、説明ボタンをiに丸へ変更しました。Gestaltの手動バックアップと書き出しにも対応しています。",
-  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/poth0le-releases/main/poth0le-2.6.0.ipa",
+  "version": "2.7.0",
+  "build": 7,
+  "notes": "アプリ単体でSpringBoardを再起動できるリスプリング機能を追加しました。設定の適用やバックアップの復元のあとに案内が表示され、ホームとツールからも実行できます。",
+  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/poth0le-releases/main/poth0le-2.7.0.ipa",
   "releasedAt": "2026-12-29"
 }
