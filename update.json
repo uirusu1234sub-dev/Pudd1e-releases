@@ -1,6 +1,6 @@
 {
-  "version": "2.9.0",
-  "build": 10,
-  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/Pudd1e-2.9.0.ipa",
-  "notes": "ホームの「おすすめの設定」を削除し、内蔵SLMによるAI案内、個別設定、バックアップタブなどを追加しました。"
+  "version": "2.10.0",
+  "build": 11,
+  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/Pudd1e-2.10.0.ipa",
+  "notes": "AI機能を削除しました。"
 }
