@@ -1,6 +1,6 @@
 {
-  "version": "2.11.1",
-  "build": 13,
-  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/Pudd1e-2.11.1.ipa",
-  "notes": "アプリ名の表示をPudd1eに統一しました。"
+  "version": "2.12.0",
+  "build": 14,
+  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/Pudd1e-2.12.0.ipa",
+  "notes": "設定コードを青い粒子の配置で保存・読み込みできるようにし、カメラ撮影での読み込みと個別設定のロックを追加しました。"
 }
