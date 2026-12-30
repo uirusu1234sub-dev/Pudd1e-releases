@@ -1,6 +1,6 @@
 {
-  "version": "2.10.0",
-  "build": 11,
-  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/Pudd1e-2.10.0.ipa",
-  "notes": "AI機能を削除しました。"
+  "version": "2.11.0",
+  "build": 12,
+  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/Pudd1e-2.11.0.ipa",
+  "notes": "アプリアイコンを全面表示にし、設定コードをQR写真として保存・読み込みできるようにしました。言語切り替え時の表示も修正しました。"
 }
