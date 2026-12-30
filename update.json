@@ -1,6 +1,4 @@
 {
-  "version": "2.12.0",
-  "build": 14,
-  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/Pudd1e-2.12.0.ipa",
-  "notes": "設定コードを青い粒子の配置で保存・読み込みできるようにし、カメラ撮影での読み込みと個別設定のロックを追加しました。"
+  "version": "27",
+  "notes": "最初の公開バージョン 27 を準備しています。"
 }
