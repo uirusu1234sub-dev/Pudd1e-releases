@@ -1,7 +1,6 @@
 {
-  "version": "2.8.0",
-  "build": 8,
-  "notes": "アプリアイコンを通常とダークの2種類にしました。IPAの取り込みと確認、App IDと署名の管理、ソースの閲覧、デーモン無効化の準備、PosterBoardパックの保管、リフレッシュレートの確認、機種偽装プリセットを追加しました。表示言語はシステム、日本語、English、简体中文、Españolから選べます。",
-  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/poth0le-releases/main/poth0le-2.8.0.ipa",
-  "releasedAt": "2026-12-30"
+  "version": "2.9.0",
+  "build": 10,
+  "ipaURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/Pudd1e-2.9.0.ipa",
+  "notes": "ホームの「おすすめの設定」を削除し、内蔵SLMによるAI案内、個別設定、バックアップタブなどを追加しました。"
 }

@@ -1,16 +1,16 @@
-# poth0le releases
+# Pudd1e releases
 
-iPhone / iPad 向け MobileGestalt カスタマイズアプリ「poth0le」の IPA 配布リポジトリです。脱獄せずに機能フラグを切り替え、通常は表示されない設定や機能を試すことができます。設定の適用、バックアップ、復元はすべて端末上だけで完結します。
+iPhone / iPad 向け MobileGestalt カスタマイズアプリ「Pudd1e」の IPA 配布リポジトリです。脱獄せずに機能フラグを切り替え、通常は表示されない設定や機能を試すことができます。設定の適用、バックアップ、復元はすべて端末上だけで完結します。
 
-画面は日本語、英語、中国語（簡体字）、スペイン語に対応し、システム言語にも合わせられます。ソースコードと英語版の説明は [poth0le](https://github.com/uirusu1234sub-dev/poth0le)（[English README](https://github.com/uirusu1234sub-dev/poth0le/blob/main/README.en.md)）にあります。
+画面は日本語、英語、中国語（簡体字）、スペイン語に対応し、システム言語にも合わせられます。ソースコードと英語版の説明は [Pudd1e](https://github.com/uirusu1234sub-dev/Pudd1e)（[English README](https://github.com/uirusu1234sub-dev/Pudd1e/blob/main/README.en.md)）にあります。
 
 ## ダウンロード
 
 | バージョン | ビルド | ファイル |
 | --- | --- | --- |
-| 2.8.0 | 8 | [poth0le-2.8.0.ipa](https://github.com/uirusu1234sub-dev/poth0le-releases/releases/download/v2.8.0/poth0le-2.8.0.ipa) |
+| 2.8.0 | 8 | [Pudd1e-2.8.0.ipa](https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/download/v2.8.0/Pudd1e-2.8.0.ipa) |
 
-過去のバージョンは [Releases](https://github.com/uirusu1234sub-dev/poth0le-releases/releases) から入手できます。アプリ内のアップデート確認は、このリポジトリの `update.json` を参照します。
+過去のバージョンは [Releases](https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases) から入手できます。アプリ内のアップデート確認は、このリポジトリの `update.json` を参照します。
 
 ## 機能
 
@@ -38,7 +38,7 @@ iPhone / iPad 向け MobileGestalt カスタマイズアプリ「poth0le」の I
 2. SideStore、AltStore、Feather、LiveContainer などで署名してインストールします。PC は不要です
 3. 起動したら、まず「ツール」＞「バックアップ」で現在の状態を保存してください
 
-Bundle ID は全バージョン共通で `com.poth0le.app` に固定し、アプリ拡張機能も含んでいないため、署名に必要な App ID はこの1つだけです。同じ Apple ID で署名して上書きインストールすれば、アップデートのたびに新しい App ID を消費せず、アプリ内のデータも引き継がれます。署名ツール側で Bundle ID を変更した場合や、別の Apple ID で署名した場合は、別の App ID として扱われます。
+Bundle ID は全バージョン共通で `com.Pudd1e.app` に固定し、アプリ拡張機能も含んでいないため、署名に必要な App ID はこの1つだけです。同じ Apple ID で署名して上書きインストールすれば、アップデートのたびに新しい App ID を消費せず、アプリ内のデータも引き継がれます。署名ツール側で Bundle ID を変更した場合や、別の Apple ID で署名した場合は、別の App ID として扱われます。
 
 ## 使い方
 
@@ -55,7 +55,7 @@ Bundle ID は全バージョン共通で `com.poth0le.app` に固定し、アプ
 
 - 機能フラグを切り替えても、対応するハードウェアがない機能は動作しません。機種偽装は Face ID やカメラなどに影響することがあります
 - LTPO に対応していない液晶モデルでは、パネル自体のリフレッシュレートは下げられません。「常時表示の低更新モード」で減らせるのはロック画面の描画更新だけです。バックライトは点いたままのため、画面を消している状態より電池を使うことがあります
-- poth0le 自体は Apple ID での署名、端末とのペアリング、直接インストール、再署名はできません。署名とインストールには AltLoad、SideStore、Feather、LiveContainer などの専用ツールが必要です
+- Pudd1e 自体は Apple ID での署名、端末とのペアリング、直接インストール、再署名はできません。署名とインストールには AltLoad、SideStore、Feather、LiveContainer などの専用ツールが必要です
 - デーモンの直接無効化と PosterBoard への直接適用はできません。ペアリングと専用転送を使う対応ツールへ、選択やパックを引き渡す形になります
 - ゲストアプリをコンテナ内で実行する機能はありません
 - 電池の最大容量やサイクル数は、脱獄していない環境では取得できません
