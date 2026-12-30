@@ -6,11 +6,11 @@ iPhone / iPad 向け MobileGestalt カスタマイズアプリ「Pudd1e」の IP
 
 ## ダウンロード
 
-最新版は 2.11.0（ビルド 12）です。
+最新版は 2.11.1（ビルド 13）です。
 
 | バージョン | ビルド | ファイル |
 | --- | --- | --- |
-| 2.11.0 | 12 | [Pudd1e-2.11.0.ipa](https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/download/v2.11.0/Pudd1e-2.11.0.ipa) |
+| 2.11.1 | 13 | [Pudd1e-2.11.1.ipa](https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/download/v2.11.1/Pudd1e-2.11.1.ipa) |
 
 アプリ内のアップデート確認は、このリポジトリの `update.json` を参照します。
 
