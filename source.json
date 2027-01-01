@@ -1,0 +1,56 @@
+{
+  "name": "Pudd1e",
+  "identifier": "com.poth0le.app.source",
+  "subtitle": "Non-jailbreak iOS customization toolbox / 非脱獄iOSカスタマイズ",
+  "description": "Official AltStore/SideStore source for Pudd1e, a non-jailbreak iOS customization toolbox with MobileGestalt presets, backups, profiles, and on-device tools. Pudd1e公式ソースです。",
+  "iconURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e/main/docs/icon-light.png",
+  "website": "https://github.com/uirusu1234sub-dev/Pudd1e",
+  "tintColor": "#1D6FF2",
+  "featuredApps": [
+    "com.poth0le.app"
+  ],
+  "apps": [
+    {
+      "name": "Pudd1e",
+      "bundleIdentifier": "com.poth0le.app",
+      "developerName": "プラネット・マンティス",
+      "subtitle": "Non-jailbreak iOS customization toolbox",
+      "localizedDescription": "Pudd1e is a non-jailbreak customization toolbox for iPhone and iPad. It brings MobileGestalt presets and key editing, device spoofing, Liquid Glass and Dynamic Island options, backups and restore, profiles and settings codes, Pudd1eShare nearby sharing, file tools, Wi-Fi file sharing, and many on-device utilities into one native SwiftUI app.\n\n日本語: Pudd1eは、脱獄なしで使えるiPhone／iPad向けカスタマイズアプリです。MobileGestaltのプリセットとキー編集、機種偽装、Liquid GlassやDynamic Islandの設定、バックアップと復元、プロファイルと設定コード、Pudd1eShareによる近くの端末との共有、ファイルツール、Wi-Fiファイル共有などをまとめています。\n\nPlease back up your device before changing system settings. Some features depend on the device, iOS version, and signing method; an App Group may be required. / システム設定を変更する前に、端末のバックアップを作成してください。一部の機能は機種、iOSバージョン、署名方法に依存し、App Groupが必要な場合があります。",
+      "iconURL": "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e/main/docs/icon-light.png",
+      "tintColor": "#1D6FF2",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "27",
+      "versionDate": "2027-01-01T03:09:13Z",
+      "downloadURL": "https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/download/v27/Pudd1e-27.ipa",
+      "size": 19225169,
+      "versions": [
+        {
+          "version": "27",
+          "buildVersion": "15",
+          "date": "2027-01-01T03:09:13Z",
+          "localizedDescription": "Pudd1e 27 is the first public release. / Pudd1e 27は最初の公開版です。",
+          "downloadURL": "https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/download/v27/Pudd1e-27.ipa",
+          "size": 19225169,
+          "sha256": "37c4a57d521e7a310c981b32459b6ca18fd02ca67fc45b6cd35762157494d740",
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "Pudd1e 27 released / Pudd1e 27を公開しました",
+      "identifier": "pudd1e-27-release",
+      "caption": "The first public release is available. / 最初の公開版を利用できます。",
+      "date": "2027-01-01T03:09:13Z",
+      "tintColor": "#1D6FF2",
+      "url": "https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/tag/v27",
+      "notify": true
+    }
+  ]
+}
