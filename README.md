@@ -84,3 +84,19 @@ Bundle ID は全バージョン共通で `com.poth0le.app` に固定し、アプ
 [GNU GPL v3](https://github.com/uirusu1234sub-dev/Pudd1e/blob/main/LICENSE)
 
 セキュリティ研究と教育目的に限ります。
+
+## AltStore / SideStore source
+
+Add this source URL in AltStore, SideStore, LiveContainer, or Feather:
+
+```text
+https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/source.json
+```
+
+## AltStore／SideStoreソース
+
+AltStore、SideStore、LiveContainer、Featherで、次のソースURLを追加してください。
+
+```text
+https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/source.json
+```
